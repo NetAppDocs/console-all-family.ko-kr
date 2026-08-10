@@ -1,0 +1,29 @@
+---
+product-family:
+  title: NetApp Console 및 NetApp Console 로컬 배포
+  lead: NetApp은 NetApp Console과 NetApp Console 로컬 배포라는 두 가지 방식으로 통합 스토리지 관리 플랫폼을 운영할
+    수 있도록 지원합니다. 두 방식 모두 공통된 기반을 공유하지만 아키텍처, 연결성, 기능 범위 및 운영 모델에서 차이가 있습니다.
+  summary: NetApp은 통합 스토리지 관리 플랫폼을 실행하는 두 가지 방법인 NetApp Console과 NetApp Console 로컬
+    배포를 제공합니다. 두 방식 모두 공통된 기반을 공유하지만 아키텍처, 연결성, 기능 범위 및 운영 모델에서 차이가 있습니다.
+  sidebarlinks:
+  - title: 모두
+    tags: all
+    class: active
+  - title: NetApp Console
+    tags: console
+  - title: NetApp Console 로컬 배포
+    tags: console-local
+  tiles:
+  - title: NetApp Console 및 NetApp Console 로컬 배포에 대해 알아보십시오.
+    url: intro-family.html
+    summary: NetApp Console 로컬 배포와 NetApp Console을 비교하십시오.
+    tags: all, console, console-local
+  - title: NetApp Console
+    url: "../console-family/index.html"
+    summary: NetApp Console이 하이브리드 클라우드 스토리지 환경을 관리하는 데 어떻게 도움이 되는지 알아보십시오.
+    tags: console, all
+  - title: NetApp Console 로컬 배포
+    url: "../console-local-family/index.html"
+    summary: NetApp Console 로컬 배포를 통해 팀이 온프레미스 환경에서 하나의 안전한 제어 플레인을 통해 지능형 플릿 관리 기능을
+      활용하는 방법을 알아보십시오.
+    tags: console-local, all
