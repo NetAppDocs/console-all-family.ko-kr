@@ -30,8 +30,6 @@
   <block id="69c0257b1ba8a3ba7687d4f7a9883d7f" category="list-text">스토리지 조건 변경 시 관련 팀에 알림이 전달되도록 이메일 및 웹훅 알림 채널을 구성합니다. 웹훅은 기존 모니터링 및 인시던트 관리 툴과 통합됩니다.</block>
   <block id="00c24ecc0e9a6f1c6a5202f40e8c96c1" category="paragraph">콘솔 로컬 배포는 온프레미스 ONTAP 클러스터 및 NetApp Backup and Recovery를 지원합니다. 또한 연합 인증을 위해 Active Directory와 통합되며 로컬 사용자를 위한 다중 요소 인증을 지원합니다.</block>
   <block id="be6ca74d1ea996c7c4fe59d3f22d39a4" category="paragraph">콘솔 로컬 배포는 정책 기반 프로비저닝, 자동화된 규정 준수 검사 및 완벽한 데이터 주권이 필요한 대규모 온프레미스 ONTAP 환경을 보유한 조직에 가장 적합합니다.</block>
-  <block id="70b86d6aa7fb00fd1d760b33b8607159" category="inline-link-macro">NetApp Console 로컬 배포에 대해 알아보십시오^.</block>
-  <block id="f64bf1d04df251b82d06554b478f9ae4" category="paragraph"><block ref="f64bf1d04df251b82d06554b478f9ae4" category="inline-link-macro-rx"></block></block>
   <block id="0161e3d40bdbea6ca6998c8c60165b33" category="section-title">기능 비교</block>
   <block id="bfd15aa26ba0ced782240c4a8b7e517e" category="section-title">스토리지 관리</block>
   <block id="21021ea0e52be8e9c599f4dff41e5be0" category="cell">기능</block>
@@ -81,4 +79,6 @@
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">NetApp Console이 하이브리드 클라우드 스토리지 환경을 관리하는 데 어떻게 도움이 되는지 알아보십시오.</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">NetApp Console 로컬 배포를 통해 팀이 온프레미스 환경에서 하나의 안전한 제어 플레인을 통해 지능형 플릿 관리 기능을 활용하는 방법을 알아보십시오.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">NetApp Console 로컬 배포에 대해 알아보기</block>
+  <block id="52ae244e9f2a39b24f6e7062c06f1548" category="inline-link-macro">NetApp Console 로컬 배포에 대해 알아보십시오.</block>
+  <block id="a8f4a115cb2472a4344e18b6a59c28a7" category="paragraph"><block ref="a8f4a115cb2472a4344e18b6a59c28a7" category="inline-link-macro-rx"></block></block>
 </blocks>
