@@ -1,21 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <blocks>
-  <block id="ac63bb5663971c98e9ad66f59e257a30" category="summary">NetApp Console은 콘솔 에이전트를 사용하여 클라우드 및 온프레미스 스토리지 시스템을 관리하는 SaaS 애플리케이션입니다. NetApp Console 로컬 배포는 정책 시행, 드리프트 수정 및 완벽한 데이터 주권을 제공하는 엔터프라이즈 규모의 ONTAP 플릿 관리를 위한 자체 호스팅 방식의 에이전트리스 가상 머신입니다.</block>
   <block id="e9136b652dc2f76f18a9d738127bb6a3" category="doc">NetApp Console과 NetApp Console 로컬 배포 비교</block>
-  <block id="0aa0a64aaeee0597df416c44affddd02" category="paragraph">NetApp은 통합 스토리지 관리 플랫폼을 실행하는 두 가지 방법인 NetApp Console과 NetApp Console 로컬 배포를 제공합니다. 두 방식 모두 공통된 기반을 공유하지만 아키텍처, 연결성, 기능 범위 및 운영 모델에서 차이가 있습니다. NetApp Console은 사용자 환경에 배포된 Console 에이전트를 사용하여 스토리지 시스템을 관리합니다. NetApp Console 로컬 배포는 에이전트가 필요 없는 가상 머신입니다. NetApp Console 로컬 배포는 ONTAP 클러스터와 직접 통신하며 NetApp Console에서 제공되지 않는 엔터프라이즈급 스토리지 관리 기능을 제공합니다.</block>
-  <block id="8e3ec462216d5097444b77ca00f80473" category="admonition">클라우드 및 온프레미스 환경을 관리하고 NetApp에서 플랫폼 인프라를 관리하도록 하려면 NetApp Console을 선택하십시오. 대규모 온프레미스 ONTAP 환경을 관리하고 완벽한 데이터 주권 및 정책 기반 스토리지 관리가 필요한 경우 NetApp Console 로컬 배포를 선택하십시오.</block>
   <block id="3c031b939f6ec312ee601d021e7a6644" category="section-title">NetApp Console</block>
-  <block id="d7500dc8af696cd476663bebb9d0fcb4" category="paragraph">NetApp은 NetApp Console을 SaaS 애플리케이션으로 호스팅하고 유지 관리합니다. 가입 후 즉시 스토리지 관리를 시작할 수 있습니다. 스토리지 시스템 관리를 위해 클라우드 또는 온프레미스 환경에 경량 Console 에이전트를 배포합니다. 에이전트는 NetApp Console 플랫폼에 아웃바운드로 연결되며, NetApp은 플랫폼 인증, 업그레이드 및 가용성을 자동으로 처리합니다.</block>
   <block id="773ad4889739d9b22df6b5f152501006" category="paragraph">NetApp Console은 제한된 모드(아웃바운드 연결이 제한된 자체 퍼블릭 클라우드에 설치)와 프라이빗 모드(온프레미스 또는 클라우드에 설치하고 NetApp Console 플랫폼에 연결할 수 없는 모드, 에어갭 환경 포함)도 지원합니다.</block>
   <block id="09e422c729719f602773531e14c7fdcb" category="inline-link">NetApp Console 배포 모드에 대해 알아보세요</block>
-  <block id="5ceffe99385ecce35b5a538a16ca57cb" category="paragraph"><block ref="dc7c11e9da585b9fa1e35ca44da95ccc" category="inline-link-rx"></block>.</block>
-  <block id="6bc8e262d6c87c1cc67ba2e2ef69c080" category="paragraph">NetApp Console은 Amazon FSx for ONTAP, Cloud Volumes ONTAP, Amazon S3, Google Cloud Storage, E-Series, StorageGRID, 온프레미스 ONTAP 클러스터 등의 클라우드 스토리지를 포함하여 가장 광범위한 스토리지 시스템을 지원합니다. NetApp Backup and Recovery, NetApp Disaster Recovery, NetApp Ransomware Resilience, NetApp Copy and Sync, NetApp Data Classification 등을 포함한 전체 NetApp 데이터 서비스 제품군에 대한 액세스를 제공합니다. NetApp Console은 Digital Advisor, Lifecycle Planning, Sustainability 대시보드 등의 지원 계약 기능도 제공합니다.</block>
-  <block id="abd3ebf1d0176fca066a577a665824f3" category="paragraph">NetApp Console은 가장 많은 기능을 원하고, 운영 유지 관리에 드는 노력을 줄이며, 유연한 라이선스를 원하는 하이브리드 클라우드 환경을 관리하는 조직에 가장 적합합니다.</block>
-  <block id="78c9351d6bfa969cec1e259c5314fb98" category="inline-link">NetApp Console에 대해 알아보십시오^.</block>
-  <block id="a005dfa7e9da2ab070c9b2a2cc506605" category="paragraph"><block ref="a005dfa7e9da2ab070c9b2a2cc506605" category="inline-link-rx"></block></block>
   <block id="fae210aa9f9d8906ee39264d97001f11" category="section-title">NetApp Console 로컬 배포</block>
-  <block id="fcc4637d90c046c4a4ef32a9afdaa6fc" category="paragraph">NetApp Console 로컬 배포를 사용하면 관리 트래픽이 환경 외부로 나가지 않고 NetApp Console 제어 플레인을 온프레미스 인프라 내에서 완전히 실행할 수 있습니다. 가상 어플라이언스 이미지를 사용하여 콘솔을 가상 머신으로 배포하고 vCenter 환경의 다른 가상 머신처럼 관리할 수 있습니다. 콘솔 에이전트는 필요하지 않습니다. 가상 머신은 ONTAP 클러스터와 직접 통신합니다.</block>
-  <block id="5fb781e175de9970e2718bb94cc3d721" category="paragraph">NetApp 콘솔 프라이빗 모드는 에어갭 및 온프레미스 배포도 지원하지만, 콘솔 로컬 배포는 엔터프라이즈 규모의 ONTAP 플릿 관리를 위해 특별히 설계되었습니다. 이 모드는 다른 NetApp 콘솔 배포 모드에서는 사용할 수 없는 기능을 추가합니다.</block>
   <block id="0d7759ae1f20023b009816231b4ec556" category="list-text">스토리지 클래스 정책</block>
   <block id="704be31d8e2a42e0c7ff6b6f16b73c3e" category="list-text">스토리지 표준을 성능, 용량 및 계층화 요구 사항을 묶어 재사용 가능한 템플릿으로 한 번만 정의합니다. 모든 프로비저닝은 승인된 클래스를 사용하며, Console 로컬 배포는 워크로드를 지속적으로 모니터링하여 규정 준수 여부를 확인하고 편차를 식별합니다.</block>
   <block id="6d84cd31d161fe86d10b8600c9e49fd4" category="list-text">Fleet 관리</block>
@@ -25,17 +14,13 @@
   <block id="f54523e7e9970026552c0beada420de7" category="list-text">대규모 언어 모델 통합</block>
   <block id="dbebae0d47896a2bb083de1589f27131" category="list-text">자연어를 사용하여 스토리지를 프로비저닝하고, 경고를 조사하고, 스토리지 환경에 대한 상황별 답변을 얻으려면 자체 대규모 언어 모델에 연결하십시오.</block>
   <block id="8375d985c183af61065e987103e69be9" category="list-text">안내형 및 자동화된 문제 해결</block>
-  <block id="2d9389b28f495b8afdcdf8f214f11df3" category="list-text">워크로드가 스토리지 클래스를 벗어나거나 경고가 발생하면 Console 로컬 배포를 통해 Fix-It 권장 사항을 제공합니다. 안내에 따라 단계별로 문제를 해결하거나 원클릭 자동 복구 기능을 사용하여 수동 작업 없이 규정 준수를 복원할 수 있습니다.</block>
   <block id="73c797fde7608d30c65279e6ca248835" category="list-text">이메일 및 웹훅을 통한 알림 전송</block>
   <block id="69c0257b1ba8a3ba7687d4f7a9883d7f" category="list-text">스토리지 조건 변경 시 관련 팀에 알림이 전달되도록 이메일 및 웹훅 알림 채널을 구성합니다. 웹훅은 기존 모니터링 및 인시던트 관리 툴과 통합됩니다.</block>
-  <block id="00c24ecc0e9a6f1c6a5202f40e8c96c1" category="paragraph">콘솔 로컬 배포는 온프레미스 ONTAP 클러스터 및 NetApp Backup and Recovery를 지원합니다. 또한 연합 인증을 위해 Active Directory와 통합되며 로컬 사용자를 위한 다중 요소 인증을 지원합니다.</block>
-  <block id="be6ca74d1ea996c7c4fe59d3f22d39a4" category="paragraph">콘솔 로컬 배포는 정책 기반 프로비저닝, 자동화된 규정 준수 검사 및 완벽한 데이터 주권이 필요한 대규모 온프레미스 ONTAP 환경을 보유한 조직에 가장 적합합니다.</block>
   <block id="0161e3d40bdbea6ca6998c8c60165b33" category="section-title">기능 비교</block>
   <block id="bfd15aa26ba0ced782240c4a8b7e517e" category="section-title">스토리지 관리</block>
   <block id="21021ea0e52be8e9c599f4dff41e5be0" category="cell">기능</block>
   <block id="6c253a8aff5dfa835a77545b3006abc8" category="cell">온프레미스 ONTAP 클러스터</block>
   <block id="23dad8eedc041cc12dbd56726f7f5a94" category="cell">예 (콘솔 에이전트 필요)</block>
-  <block id="f92b8f818d9b311ddfe493bf8fd9d4d1" category="cell">예 (콘솔 가상 머신과의 직접 통신)</block>
   <block id="5a33f8c167d1b84a718d0a9ab656e684" category="cell">클라우드 스토리지 시스템(Amazon FSx for ONTAP, Cloud Volumes ONTAP, Amazon S3 등)</block>
   <block id="93cba07454f06a4a960172bbd6e2a435" category="cell">예</block>
   <block id="bafd7322c6e97d25b6299b5d6fe8920b" category="cell">아니요</block>
@@ -51,18 +36,13 @@
   <block id="d7ae72f8784c3d332b0fa036311ef934" category="cell">AI 지원 운영을 위한 대규모 언어 모델 통합</block>
   <block id="c72a03504491ce72b87c21f210031a3e" category="section-title">콘솔 설정 및 보안</block>
   <block id="a0e3089d312c100208595d685b4104d2" category="cell">배포 모델</block>
-  <block id="9e2f8f0cf1d9ef87b70b0927b7aa6315" category="cell">Software as a service, NetApp에서 호스팅(다양한 배포 모드 제공)</block>
-  <block id="e94cfdb1bcf6790d1866d9d05ab27a2c" category="cell">자체 인프라에서 호스팅되는 가상 머신</block>
   <block id="ab73a743c1f5fee13984f7219394896a" category="cell">Console 에이전트 필요</block>
   <block id="85ed230bbcc941c129c9222b688edfe4" category="cell">소프트웨어 업그레이드</block>
   <block id="18989411927d889b19d609bcc0020172" category="cell">자동, NetApp 관리</block>
   <block id="e1ba155a9f2e8c3be94020eef32a0301" category="cell">수동</block>
   <block id="bd521aa973861d923b4649240bf09964" category="cell">사용자 인터페이스 액세스</block>
-  <block id="860d51de2751d60b75aa2bf4908d091f" category="cell">NetApp 콘솔 애플리케이션(인터넷 또는 가상 머신 액세스)</block>
-  <block id="04628071892bff31fcda3d0180ce0e14" category="cell">콘솔 가상 머신(로컬, 인터넷 연결 필요 없음)</block>
   <block id="a492925ae64557e89b32f29da418b5eb" category="cell">데이터 주권</block>
   <block id="8128bb2b2b16d567cc51992879a88b83" category="cell">관리 트래픽은 NetApp Console 플랫폼으로 전송됩니다.</block>
-  <block id="9a85d1c8f123f061c5e7f2ebb079e094" category="cell">데이터나 관리 트래픽이 사용자 환경 외부로 유출되지 않습니다.</block>
   <block id="9c5d46a76492e92eb9d02ae973277f0b" category="cell">Active Directory 통합</block>
   <block id="eed7d7eea79968152bcb0157d198eeea" category="cell">ID 페더레이션</block>
   <block id="53a3be21a870370dce986e82b79657cb" category="cell">다중 요소 인증(로컬 사용자)</block>
@@ -79,6 +59,25 @@
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">NetApp Console이 하이브리드 클라우드 스토리지 환경을 관리하는 데 어떻게 도움이 되는지 알아보십시오.</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">NetApp Console 로컬 배포를 통해 팀이 온프레미스 환경에서 하나의 안전한 제어 플레인을 통해 지능형 플릿 관리 기능을 활용하는 방법을 알아보십시오.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">NetApp Console 로컬 배포에 대해 알아보기</block>
-  <block id="52ae244e9f2a39b24f6e7062c06f1548" category="inline-link-macro">NetApp Console 로컬 배포에 대해 알아보십시오.</block>
-  <block id="a8f4a115cb2472a4344e18b6a59c28a7" category="paragraph"><block ref="a8f4a115cb2472a4344e18b6a59c28a7" category="inline-link-macro-rx"></block></block>
+  <block id="dad0d3e68d548dfae227d7773de88893" category="summary">NetApp Console(SaaS)과 ONTAP, StorageGRID 및 E-Series 시스템을 위한 자체 호스팅 가상 머신(VM)인 NetApp Console 로컬 배포를 비교하십시오.</block>
+  <block id="0987cd93e23263995c645ae66e101eb6" category="admonition">클라우드 및 온프레미스 환경을 관리하고 NetApp에서 플랫폼 인프라를 처리하도록 하려면 NetApp Console을 선택하십시오. 대규모 온프레미스 스토리지 환경을 관리하고 정책 기반 스토리지 관리 및 자체 인프라 내에 유지되는 관리 트래픽이 필요한 경우 NetApp Console 로컬 배포를 선택하십시오.</block>
+  <block id="98af34df4a0b32e3dc04714102141747" category="paragraph">NetApp은 NetApp Console을 SaaS 애플리케이션으로 호스팅하고 유지 관리합니다. 스토리지 시스템을 관리하려면 클라우드 또는 온프레미스 환경에 Console 에이전트를 배포합니다. 에이전트는 NetApp Console 플랫폼에 아웃바운드로 연결되며, NetApp은 플랫폼 인증, 업그레이드 및 가용성을 자동으로 처리합니다.</block>
+  <block id="32ef743eec8d1960468ee10a3c5852f2" category="paragraph"><block ref="6c90d7f16c5f8e8c87a61f8328eb6845" category="inline-link-rx"></block>.</block>
+  <block id="ca2cd882d74c9e439ff76c317d9f7f3b" category="paragraph">NetApp Console은 Amazon FSx for ONTAP, Cloud Volumes ONTAP, Amazon S3, Google Cloud Storage, 온프레미스 ONTAP 클러스터, E-Series, StorageGRID 등 가장 광범위한 스토리지 시스템을 지원합니다. 또한 NetApp Backup and Recovery, NetApp Disaster Recovery, NetApp Ransomware Resilience, NetApp Copy and Sync, NetApp Data Classification과 Digital Advisor, Lifecycle Planning, Sustainability 대시보드 등 지원 계약 기능을 제공합니다.</block>
+  <block id="b0be8ab9543f692468afd4189eda23e9" category="inline-link">NetApp Console에 대해 알아보세요</block>
+  <block id="73653f5d96793a5c5e4d817f12d3d4b0" category="paragraph"><block ref="e9e4d6279f770eb657b83e23afef803a" category="inline-link-rx"></block>.</block>
+  <block id="0a14b4daafd351250b1abaa1490abc85" category="paragraph">Console 로컬 배포를 사용하면 NetApp Console 컨트롤 플레인을 자체 온프레미스 인프라 내에서 완전히 실행할 수 있습니다. 관리 트래픽은 아웃바운드 인터넷 액세스가 필요한 기능(NetApp에 대한 AutoSupport 메시지, Amazon S3 또는 Azure Blob Storage에 대한 NetApp Backup and Recovery 백업, 사용자가 구성하는 대규모 언어 모델 엔드포인트에 대한 요청)을 제외하고 사용자 환경 내에 유지됩니다. 가상 어플라이언스 이미지에서 Console 로컬 배포 가상 머신(VM)을 배포하고 vCenter 환경의 다른 VM처럼 관리합니다. Console 에이전트는 필요하지 않습니다. Console 로컬 배포 VM은 관리하는 ONTAP, StorageGRID 및 E-Series 시스템과 직접 통신합니다.</block>
+  <block id="ce628c139ad349eba5d7fda8755f3bd5" category="paragraph">콘솔 로컬 배포는 프라이빗 모드를 포함하여 다른 어떤 NetApp Console 배포 모드에서도 사용할 수 없는 다음과 같은 기능을 추가합니다:</block>
+  <block id="e2d9d1f3da55c0d46b0c81d352e61034" category="list-text">워크로드가 스토리지 클래스를 벗어나거나 경고가 발생하면 Fix-It 권장 사항을 사용하여 규정 준수를 복원하세요. 단계별 안내 또는 원클릭 자동화된 복구 기능을 사용할 수 있습니다.</block>
+  <block id="c12e1088f6a97dccd16e03a9851d31da" category="paragraph">콘솔 로컬 배포는 온프레미스 ONTAP 클러스터, StorageGRID 및 E-Series 시스템, NetApp Backup and Recovery, 그리고 <block ref="e7c93768ccad6f29f731bd2947f987c7" category="inline-link-macro-rx"></block>을(를) 지원합니다. 또한 Active Directory와 통합되며 로컬 사용자를 위한 다중 요소 인증을 지원합니다.</block>
+  <block id="ac2d7625e323010740bb75ef56225b3d" category="inline-link-macro">NetApp Console 로컬 배포에 대해 알아보십시오.</block>
+  <block id="c2a59b63c72aa3ae5779c3af980c6f42" category="paragraph"><block ref="2ce5a230a063cd360afdb607c74b52f8" category="inline-link-macro-rx"></block>.</block>
+  <block id="f737a3af5bdb18ac337e64c528508b3d" category="cell">예 (콘솔 로컬 배포 VM에서 직접 통신)</block>
+  <block id="8c1c46a6889959a7bb4de9b163cfa96b" category="cell">ONTAP 업그레이드</block>
+  <block id="18f57d600a92c92b9c8e184c2871790b" category="cell">ONTAP MetroCluster</block>
+  <block id="879279881b2571740b5090da5a44355e" category="cell">NetApp에서 호스팅하는 서비스형 소프트웨어입니다. 제한된 모드 및 프라이빗 모드에서는 자체 환경에 설치합니다.</block>
+  <block id="776d6554a0c20f59c7433049ad84c8cd" category="cell">자체 인프라에서 자체 호스팅되는 VM</block>
+  <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Console 애플리케이션(인터넷 또는 VM 액세스)</block>
+  <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">콘솔 로컬 배포 VM</block>
+  <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">관리 트래픽은 AutoSupport 메시지, Amazon S3 또는 Azure Blob Storage로의 Backup and Recovery 백업, 그리고 사용자가 구성한 대규모 언어 모델 엔드포인트에 대한 요청을 제외하고는 사용자 환경 내에 유지됩니다.</block>
 </blocks>
