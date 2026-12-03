@@ -14,15 +14,15 @@ product-family:
   - title: NetApp Console 로컬 배포
     tags: console-local
   tiles:
-  - title: NetApp Console 및 NetApp Console 로컬 배포에 대해 알아보십시오.
+  - title: NetApp Console과 NetApp Console 로컬 배포 비교
     url: intro-family.html
-    summary: NetApp Console 로컬 배포와 NetApp Console을 비교하십시오.
+    summary: NetApp Console 로컬 배포와 NetApp Console 간의 차이점을 살펴보십시오.
     tags: all, console, console-local
-  - title: NetApp Console
+  - title: NetApp Console에 대해 알아보세요
     url: "../console-family/index.html"
     summary: NetApp Console이 하이브리드 클라우드 스토리지 환경을 관리하는 데 어떻게 도움이 되는지 알아보십시오.
     tags: console, all
-  - title: NetApp Console 로컬 배포
+  - title: NetApp Console 로컬 배포에 대해 알아보십시오.
     url: "../console-local-family/index.html"
     summary: NetApp Console 로컬 배포를 통해 팀이 온프레미스 환경에서 하나의 안전한 제어 플레인을 통해 지능형 플릿 관리 기능을
       활용하는 방법을 알아보십시오.
