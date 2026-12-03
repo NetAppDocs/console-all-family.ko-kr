@@ -24,6 +24,6 @@ product-family:
     tags: console, all
   - title: NetApp Console 로컬 배포에 대해 알아보십시오.
     url: "../console-local-family/index.html"
-    summary: NetApp Console 로컬 배포를 통해 팀이 온프레미스 환경에서 하나의 안전한 제어 플레인을 통해 지능형 플릿 관리 기능을
-      활용하는 방법을 알아보십시오.
+    summary: NetApp Console 로컬 배포가 어떻게 하나의 안전한 컨트롤 플레인에서 온프레미스 환경의 지능형 플릿 관리 기능을 팀에
+      제공하는지 알아보십시오.
     tags: console-local, all
